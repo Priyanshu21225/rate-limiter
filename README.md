@@ -125,6 +125,3 @@ requirements.txt
 .env.example
 ```
 
-## License
-
-Add a `LICENSE` file in the repository if you publish this project publicly.
